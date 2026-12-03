@@ -1733,3 +1733,13 @@ section { padding: clamp(5rem, 10vw, 9rem) clamp(1.25rem, 4vw, 3rem); }
 @media (min-width: 641px) {
   .nav { top: 42px; }
 }
+
+/* Topbar email: second line on phones */
+@media (max-width: 640px) {
+  .site-topbar { height: 56px !important; flex-wrap: wrap; align-content: center; row-gap: 2px; }
+  .site-topbar a { line-height: 1.3; }
+  .site-topbar .topbar-email { order: 3; flex: 0 0 100%; justify-content: center; }
+  .site-topbar .topbar-sep2 { display: none; }
+  .site-topbar > span:not(.topbar-sep2):has(+ .topbar-email:last-child) { display: none; }
+  .nav { top: 56px; }
+}
