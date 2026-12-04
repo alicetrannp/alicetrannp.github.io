@@ -1734,12 +1734,8 @@ section { padding: clamp(5rem, 10vw, 9rem) clamp(1.25rem, 4vw, 3rem); }
   .nav { top: 42px; }
 }
 
-/* Topbar email: second line on phones */
+/* Topbar email: desktop only, hidden on phones */
 @media (max-width: 640px) {
-  .site-topbar { height: 56px !important; flex-wrap: wrap; align-content: center; row-gap: 2px; }
-  .site-topbar a, .site-topbar > span { line-height: 1.3; }
-  .site-topbar .topbar-email { order: 3; flex: 0 0 100%; justify-content: center; }
-  .site-topbar .topbar-sep2 { display: none; }
+  .site-topbar .topbar-email, .site-topbar .topbar-sep2 { display: none !important; }
   .site-topbar > span:not(.topbar-sep2):has(+ .topbar-email:last-child) { display: none; }
-  .nav { top: 56px; }
 }

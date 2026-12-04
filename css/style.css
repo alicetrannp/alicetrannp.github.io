@@ -828,13 +828,8 @@ footer a:hover { color: var(--sage-lt); }
   .post-alarm { padding: 1.3rem 1.25rem; }
 }
 
-/* Topbar email: second line on phones */
+/* Topbar email: desktop only, hidden on phones */
 @media (max-width: 640px) {
-  .site-topbar { height: 56px !important; flex-wrap: wrap; align-content: center; row-gap: 2px; }
-  .site-topbar a, .site-topbar > span { line-height: 1.3; }
-  .site-topbar .topbar-email { order: 3; flex: 0 0 100%; justify-content: center; }
-  .site-topbar .topbar-sep2 { display: none; }
+  .site-topbar .topbar-email, .site-topbar .topbar-sep2 { display: none !important; }
   .site-topbar > span:not(.topbar-sep2):has(+ .topbar-email:last-child) { display: none; }
-  .nav { top: 56px; }
-  body { padding-top: 120px; }
 }
