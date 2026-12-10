@@ -1739,3 +1739,9 @@ section { padding: clamp(5rem, 10vw, 9rem) clamp(1.25rem, 4vw, 3rem); }
   .site-topbar .topbar-email, .site-topbar .topbar-sep2 { display: none !important; }
   .site-topbar > span:not(.topbar-sep2):has(+ .topbar-email:last-child) { display: none; }
 }
+
+/* Hero eyebrow: ages on their own line on phones */
+@media (max-width: 640px) {
+  .hero__eyebrow .hero__eyebrow-ages { display: block !important; }
+  .hero__eyebrow .hero__eyebrow-dot { display: none; }
+}
