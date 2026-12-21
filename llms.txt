@@ -12,7 +12,7 @@ Key facts:
 - Medicaid (Cardinal Care) plans in network: Anthem HealthKeepers Plus, UnitedHealthcare Community Plan, Humana Healthy Horizons, and Aetna Better Health of Virginia. Sentara Health Plans is not in network.
 - TRICARE: Alice Tran Psychiatric Care is a TRICARE-authorized non-network provider.
 - Maryland and Oregon: self-pay only ($400 initial evaluation, $200 follow-up); nothing is billed to insurance.
-- Self-pay pricing: initial psychiatric evaluation $400; follow-ups $200 (30 min) or $250 (45 min)
+- Self-pay pricing: initial psychiatric evaluation $400; follow-ups $200 (30 min)
 - Hours: Monday through Thursday, 9:00 AM to 5:00 PM Eastern
 - New patients: typically seen within one to two weeks; no referral needed
 - Booking: https://alicetran.intakeq.com/booking or call (703) 791-9099 or text (703) 791-9838 (texts sent to the call number are not received). Email: info@alicetrannp.com
