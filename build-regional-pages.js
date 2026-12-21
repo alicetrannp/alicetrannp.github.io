@@ -829,7 +829,7 @@ const pages = [
       </div>
       <div class="loc-faq">
         <h3>Can I be seen quickly if I am struggling right now?</h3>
-        <p>Check the <a href="https://alicetran.intakeq.com/booking" target="_blank" style="color:var(--forest);font-weight:600;">online booking calendar</a> for the earliest available slot. If it is urgent, call or text (703) 791-9099 directly — Alice's team will do their best to find something sooner. For a mental health crisis, please contact the 988 Suicide and Crisis Lifeline by calling or texting 988.</p>
+        <p>Check the <a href="https://alicetran.intakeq.com/booking" target="_blank" style="color:var(--forest);font-weight:600;">online booking calendar</a> for the earliest available slot. If it is urgent, call (703) 791-9099 or text (703) 791-9838 directly — Alice's team will do their best to find something sooner. For a mental health crisis, please contact the 988 Suicide and Crisis Lifeline by calling or texting 988.</p>
       </div>
     </div>
   </div>

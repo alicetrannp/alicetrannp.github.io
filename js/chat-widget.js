@@ -22,21 +22,21 @@
     },
     {
       keywords: ['insurance', 'aetna', 'medicaid', 'medicare', 'anthem', 'bcbs', 'blue cross', 'carelon', 'humana', 'tricare', 'in-network', 'in network', 'cover', 'covered', 'accept insurance', 'take insurance'],
-      answer: 'Alice is in-network with Aetna, Medicaid, Medicare, Carelon, Anthem BCBS Virginia, and Humana Military. Additional plans are being added. See the full updated list on the Rates page.',
+      answer: 'Alice Tran Psychiatric Care is in network with most major plans, including Aetna, Anthem, CareFirst, Cigna, UnitedHealthcare and Optum, Medicare, and Medicaid. The practice is also a TRICARE-authorized non-network provider. See the full updated list on the Rates page.',
       action: { label: 'View insurance & rates →', href: base + 'pages/rates.html' }
     },
     {
       keywords: ['self pay', 'self-pay', 'no insurance', 'without insurance', 'out of pocket', 'how much', 'cost', 'price', 'rate', 'fee', 'pay'],
-      answer: 'Self-pay rates range from $195–$350 depending on the appointment type. Full details are on the Rates page.',
+      answer: 'Self-pay rates are $400 for the initial evaluation and $200 for follow-up visits. Full details are on the Rates page.',
       action: { label: 'View self-pay rates →', href: base + 'pages/rates.html' }
     },
     {
       keywords: ['telehealth', 'virtual', 'video', 'online', 'zoom', 'remote', 'video call'],
-      answer: 'Yes! All appointments are available via secure telehealth video. You can be seen from anywhere in Virginia.'
+      answer: 'Yes! Secure video visits are available Tuesday through Thursday, from anywhere in Virginia. Maryland and Oregon video visits are self-pay.'
     },
     {
       keywords: ['in person', 'in-person', 'office visit', 'come in', 'see in person'],
-      answer: 'Most patients prefer the convenience of telehealth. However, Alice is happy to offer in-person appointments when needed, by appointment only.'
+      answer: 'In-person visits are available on Mondays at the Fairfax office. Secure video visits are available Tuesday through Thursday.'
     },
     {
       keywords: ['first appointment', 'first visit', 'initial visit', 'evaluation', 'intake', 'how long', 'long is', 'first session'],
@@ -66,7 +66,7 @@
     },
     {
       keywords: ['hours', 'open', 'when are you', 'schedule', 'available', 'monday', 'tuesday', 'wednesday', 'thursday', 'days'],
-      answer: 'Office hours are Monday–Thursday, 9am–4pm. New patients are typically seen within 1–2 weeks.'
+      answer: 'Office hours are Monday to Thursday, 9am to 5pm. New patients are typically seen within 1–2 weeks.'
     },
     {
       keywords: ['book', 'booking', 'schedule appointment', 'make appointment', 'sign up', 'get started', 'how do i start', 'how to start'],
@@ -80,7 +80,7 @@
     },
     {
       keywords: ['location', 'address', 'where', 'fairfax', 'office', 'find you'],
-      answer: 'The office address is 3060 Williams Drive, Suite 300, Fairfax, VA 22031. Most care is delivered via telehealth across all of Virginia.'
+      answer: 'The office address is 3060 Williams Drive, Suite 300, Fairfax, VA 22031. In-person visits are on Mondays, and secure video visits are available Tuesday through Thursday across Virginia.'
     },
     {
       keywords: ['crisis', 'emergency', 'urgent', 'suicidal', 'harm', 'danger', '911', '988'],
@@ -88,7 +88,7 @@
     },
     {
       keywords: ['respond', 'response', 'reply', 'message', 'email', 'voicemail', 'how long to hear', 'get back'],
-      answer: 'Emails, voicemails, and portal messages are typically responded to within 24–72 business hours. For fastest response, call <a href="tel:7037919099" style="color:#2E4A3C;font-weight:600;">(703) 791-9099</a> or text <a href="sms:+17037919031" style="color:#2E4A3C;font-weight:600;">(703) 791-9031</a>.'
+      answer: 'Emails, voicemails, and portal messages are typically responded to within 24–72 business hours. For fastest response, call <a href="tel:7037919099" style="color:#2E4A3C;font-weight:600;">(703) 791-9099</a> or text <a href="sms:+17037919838" style="color:#2E4A3C;font-weight:600;">(703) 791-9838</a>.'
     },
     {
       keywords: ['service', 'what do you offer', 'what do you do', 'therapy', 'psychotherapy', 'medication'],
@@ -101,7 +101,7 @@
     }
   ];
 
-  var FALLBACK = 'I\'m not sure about that one. For a direct answer, please call <a href="tel:7037919099" style="color:#2E4A3C;font-weight:600;">(703) 791-9099</a> or text <a href="sms:+17037919031" style="color:#2E4A3C;font-weight:600;">(703) 791-9031</a>. Messages are typically answered within 24 business hours.';
+  var FALLBACK = 'I\'m not sure about that one. For a direct answer, please call <a href="tel:7037919099" style="color:#2E4A3C;font-weight:600;">(703) 791-9099</a> or text <a href="sms:+17037919838" style="color:#2E4A3C;font-weight:600;">(703) 791-9838</a>. Messages are typically answered within 24 business hours.';
 
   var QUICK_REPLIES = [
     { label: 'Do you accept my insurance?', query: 'insurance' },

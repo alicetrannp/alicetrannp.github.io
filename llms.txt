@@ -1,17 +1,21 @@
 # Alice Tran Psychiatric Care
 
-> Board-certified psychiatric care for adults ages 18 to 65, in person in Fairfax, Virginia and by telehealth across all of Virginia, in English and Vietnamese (Tiếng Việt). Alice Tran is a dual board-certified Psychiatric Mental Health Nurse Practitioner (PMHNP-BC) and Family Nurse Practitioner (FNP-BC), trained under psychiatrist Dr. Errol Segall, MD (50+ years of experience).
+> A group psychiatry practice providing board-certified care for adults ages 18 to 65, in person in Fairfax, Virginia and by telehealth across all of Virginia, with self-pay video visits in Maryland and Oregon, in English and Vietnamese (Tiếng Việt). Alice Tran is a dual board-certified Psychiatric Mental Health Nurse Practitioner (PMHNP-BC) and Family Nurse Practitioner (FNP-BC), trained under psychiatrist Dr. Errol Segall, MD (50+ years of experience).
 
 Key facts:
+- Providers: Alice Tran, PMHNP-BC, FNP-BC (founder and lead psychiatric provider); Anissa Hawkins, PMHNP-BC (board-certified psychiatric nurse practitioner, telehealth in Virginia)
 - Services: psychiatric evaluations, medication management, supportive therapy
 - Conditions treated: anxiety, depression, ADHD, bipolar disorder, PTSD and trauma, OCD, panic disorder, insomnia, burnout, postpartum and perinatal mood, and more
-- Location: 3060 Williams Drive, Suite 300, Fairfax, VA 22031-4648 (free parking); telehealth available anywhere in Virginia
+- Location: 3060 Williams Drive, Suite 300, Fairfax, VA 22031-4648 (free parking), in-person visits on Mondays; secure video visits anywhere in Virginia Tuesday through Thursday; Maryland and Oregon by secure video, self-pay only
 - Languages: English and Vietnamese; full evaluations and follow-ups conducted in Vietnamese with no interpreter
-- Insurance: most major plans accepted, including Aetna, Anthem, Cigna, UnitedHealthcare and Optum, Medicare, and Medicaid. UnitedHealthcare Medicare is still being credentialed. Workers compensation is not accepted.
+- Insurance (Virginia, visits with Alice Tran): in network with Aetna, Anthem Blue Cross Blue Shield and Anthem HealthKeepers, CareFirst BlueCross BlueShield including the Federal Employee Program, Cigna, UnitedHealthcare and Optum, Carelon, Humana Medicare Advantage, MultiPlan and PHCS, Medicare, and Medicaid. UnitedHealthcare Medicare is still being credentialed. Workers compensation is not accepted.
+- Medicaid (Cardinal Care) plans in network: Anthem HealthKeepers Plus, UnitedHealthcare Community Plan, Humana Healthy Horizons, and Aetna Better Health of Virginia. Sentara Health Plans is not in network.
+- TRICARE: Alice Tran Psychiatric Care is a TRICARE-authorized non-network provider.
+- Maryland and Oregon: self-pay only ($400 initial evaluation, $200 follow-up); nothing is billed to insurance.
 - Self-pay pricing: initial psychiatric evaluation $400; follow-ups $200 (30 min) or $250 (45 min)
 - Hours: Monday through Thursday, 9:00 AM to 5:00 PM Eastern
 - New patients: typically seen within one to two weeks; no referral needed
-- Booking: https://alicetran.intakeq.com/booking or call/text (703) 791-9099
+- Booking: https://alicetran.intakeq.com/booking or call (703) 791-9099 or text (703) 791-9838 (texts sent to the call number are not received). Email: info@alicetrannp.com
 - Not a crisis service: for emergencies call or text 988 (Suicide and Crisis Lifeline)
 
 ## Main pages
@@ -23,6 +27,10 @@ Key facts:
 - [Conditions treated](https://alicetrannp.com/pages/conditions.html): all conditions with dedicated pages
 - [About Alice Tran](https://alicetrannp.com/pages/about.html): credentials and background
 - [About Anissa Hawkins](https://alicetrannp.com/pages/anissa-hawkins.html): board-certified psychiatric nurse practitioner, credentials and background
+- [TRICARE](https://alicetrannp.com/pages/humana-military-psychiatrist-virginia.html): TRICARE-authorized non-network provider, what that means
+- [Virginia Medicaid and Cardinal Care](https://alicetrannp.com/pages/cardinal-care-psychiatrist-virginia.html): which Medicaid plans are in network
+- [Psychiatric care in Maryland](https://alicetrannp.com/maryland/psychiatric-care-maryland.html): secure video visits, self-pay only
+- [Psychiatric care in Oregon](https://alicetrannp.com/oregon/psychiatrist-oregon.html): secure video visits, self-pay only
 - [FAQ](https://alicetrannp.com/pages/faq.html): common patient questions
 - [Contact](https://alicetrannp.com/pages/contact.html): booking, phone, address
 

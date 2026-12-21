@@ -180,7 +180,7 @@ const pages = [
     </div>
     <div class="sm-faq">
       <h3>How quickly can I be seen?</h3>
-      <p>Check the <a href="https://alicetran.intakeq.com/booking" target="_blank" style="color:var(--forest);font-weight:600;">online booking calendar</a> for real-time availability. If you do not see a slot that works, call or text (703) 791-9099.</p>
+      <p>Check the <a href="https://alicetran.intakeq.com/booking" target="_blank" style="color:var(--forest);font-weight:600;">online booking calendar</a> for real-time availability. If you do not see a slot that works, call (703) 791-9099 or text (703) 791-9838.</p>
     </div>
   </div>
 </section>
